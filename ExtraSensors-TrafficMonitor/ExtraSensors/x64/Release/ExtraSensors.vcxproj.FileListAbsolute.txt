@@ -1,0 +1,3 @@
+C:\Users\Gamer\Documents\ExtraSensors\bin\x64\Release\LibreHardwareMonitorLib.dll
+C:\Users\Gamer\Documents\ExtraSensors\ExtraSensors\x64\Release\ExtraSensors.vcxproj.AssemblyReference.cache
+C:\Users\Gamer\Documents\ExtraSensors\ExtraSensors\x64\Release\ExtraSen.745626DE.Up2Date
